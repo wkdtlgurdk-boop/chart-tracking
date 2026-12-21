@@ -205,9 +205,10 @@
   "alerted_today": {
     "date": "20261221",
     "codes": [
+      "071970",
       "318160"
     ]
   },
-  "last_sent_date": "20261218",
+  "last_sent_date": "20261221",
   "update_offset": 284921168
 }
