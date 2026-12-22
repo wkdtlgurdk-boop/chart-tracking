@@ -201,11 +201,11 @@
       "name": "제주항공"
     }
   },
-  "last_intraday_slot": "2026122119",
+  "last_intraday_slot": "2026122210",
   "alerted_today": {
-    "date": "20261221",
+    "date": "20261222",
     "codes": [
-      "071970",
+      "068270",
       "318160"
     ]
   },
