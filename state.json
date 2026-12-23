@@ -205,7 +205,7 @@
       "name": "온코닉테라퓨틱스"
     }
   },
-  "last_intraday_slot": "2026122312",
+  "last_intraday_slot": "2026122313",
   "alerted_today": {
     "date": "20261223",
     "codes": [
@@ -220,5 +220,5 @@
     ]
   },
   "last_sent_date": "20261222",
-  "update_offset": 284921171
+  "update_offset": 284921180
 }
