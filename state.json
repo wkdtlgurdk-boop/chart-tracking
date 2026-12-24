@@ -205,12 +205,13 @@
       "name": "온코닉테라퓨틱스"
     }
   },
-  "last_intraday_slot": "2026122413",
+  "last_intraday_slot": "2026122414",
   "alerted_today": {
     "date": "20261224",
     "codes": [
       "071970",
-      "271560"
+      "271560",
+      "318160"
     ]
   },
   "last_sent_date": "20261223",
